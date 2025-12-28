@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Add Note</h2>
+<form method="post">
+    <input name="title" placeholder="Title" required><br><br>
+    <textarea name="content" placeholder="Content" required></textarea><br><br>
+    <button type="submit">Save</button>
+</form>
+{% endblock %}
